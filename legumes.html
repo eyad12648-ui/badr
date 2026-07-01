@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>بقوليات | البدر | أجود التوابل والمكسرات المصرية</title>
+    <meta name="description" content="تشكيلة مميزة من البقوليات المصرية الفاخرة، منتقاة بعناية من أجود المحاصيل المحلية لضمان أعلى مستويات الجودة والنقاء.">
+    <meta name="keywords" content="البدر, بقوليات, فول, عدس, حمص, legumes, ALBADR, Egypt, export">
+    <link rel="icon" type="image/png" href="assets/images/logo-transparent.png">
+    <link rel="apple-touch-icon" href="assets/images/logo-transparent.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&family=Outfit:wght@300;500;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/flag-icons/7.3.2/css/flag-icons.min.css">
+
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/category.css">
+
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body data-theme="light">
+
+    <div class="premium-loader" id="loader">
+        <div style="text-align: center;">
+            <h2 class="gold-text" style="font-size: 3rem; letter-spacing: 5px;">AL BADR</h2>
+            <p style="color: var(--gold); letter-spacing: 2px; margin-top: 10px; font-size: 0.8rem; text-transform: uppercase;">Excellence in Export</p>
+        </div>
+    </div>
+
+    <nav id="navbar">
+        <a href="index.html" class="nav-brand">
+            <img src="assets/images/logo-transparent.png" alt="ALBADR" style="height: 50px; width: auto; max-width: 150px; object-fit: contain;">
+        </a>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html" class="nav-link" data-i18n="nav_home">الرئيسية</a></li>
+            <li><a href="index.html#about" class="nav-link" data-i18n="nav_about">من نحن</a></li>
+            <li><a href="index.html#categories" class="nav-link" data-i18n="nav_categories">المجموعة المختارة</a></li>
+            <li><a href="index.html#products" class="nav-link" data-i18n="nav_products">منتجاتنا</a></li>
+            <li><a href="index.html#contact" class="nav-link" data-i18n="nav_contact">تواصل معنا</a></li>
+        </ul>
+        <div class="nav-actions">
+            <div class="lang-switcher">
+                <button class="lang-btn" id="langBtn">
+                    <i class="fas fa-globe"></i>
+                    <span id="langLabel">AR</span>
+                    <i class="fas fa-chevron-down lang-arrow"></i>
+                </button>
+                <div class="lang-dropdown">
+                    <a href="?lang=ar" data-lang="ar" class="active">🇪🇬 <span data-i18n="language_ar">العربية</span></a>
+                    <a href="?lang=en" data-lang="en">🇬🇧 <span data-i18n="language_en">English</span></a>
+                    <a href="?lang=fr" data-lang="fr">🇫🇷 <span data-i18n="language_fr">Français</span></a>
+                </div>
+            </div>
+            <button class="theme-toggle" id="themeToggle" data-i18n-title="theme_light" title="الوضع النهاري">
+                <i class="fas fa-moon"></i>
+            </button>
+            <a href="https://wa.me/966530882651" class="nav-cta" data-i18n="order_now">اطلب الآن</a>
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+        </div>
+    </nav>
+
+    <div class="mobile-overlay" id="mobileOverlay"></div>
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-menu-header">
+            <img src="assets/images/logo-transparent.png" alt="ALBADR" style="height: 40px; width: auto; object-fit: contain;">
+            <button class="mobile-close" id="mobileClose">&times;</button>
+        </div>
+        <div class="mobile-menu-body">
+            <a href="index.html" class="mobile-link" data-i18n="nav_home">الرئيسية</a>
+            <a href="index.html#about" class="mobile-link" data-i18n="nav_about">من نحن</a>
+            <a href="index.html#categories" class="mobile-link" data-i18n="nav_categories">المجموعة المختارة</a>
+            <a href="index.html#products" class="mobile-link" data-i18n="nav_products">منتجاتنا</a>
+            <a href="index.html#contact" class="mobile-link" data-i18n="nav_contact">تواصل معنا</a>
+            <div class="mobile-menu-cta">
+                <a href="https://wa.me/966530882651" class="mobile-wa-btn"><i class="fab fa-whatsapp"></i> <span data-i18n="order_now">اطلب الآن</span></a>
+            </div>
+        </div>
+        <div class="mobile-menu-footer">
+            <a href="?lang=ar">🇪🇬 <span data-i18n="language_ar">العربية</span></a>
+            <a href="?lang=en">🇬🇧 <span data-i18n="language_en">English</span></a>
+            <a href="?lang=fr">🇫🇷 <span data-i18n="language_fr">Français</span></a>
+        </div>
+    </div>
+
+    <section class="cat-hero" data-aos="fade-in">
+        <div>
+            <h1><span class="gold-text" data-i18n="cat_legumes">بقوليات</span></h1>
+            <div class="breadcrumb">
+                <a href="index.html"><i class="fas fa-home"></i> <span data-i18n="category_breadcrumb_home">الرئيسية</span></a>
+                <i class="fas fa-chevron-left"></i>
+                <span data-i18n="cat_legumes">بقوليات</span>
+            </div>
+        </div>
+    </section>
+
+    <div class="cat-description" data-aos="fade-up">
+        <p data-i18n="cat_legumes_desc">تشكيلة مميزة من البقوليات المصرية الفاخرة، منتقاة بعناية من أجود المحاصيل المحلية لضمان أعلى مستويات الجودة والنقاء.</p>
+    </div>
+
+    <section id="products" style="padding-top: 0;">
+        <div class="products-grid">
+            <div class="product-card" data-aos="zoom-in">
+                <div class="product-image">
+                    <img src="assets/images/legumes.png" alt="لوبيا فاصوليا">
+                </div>
+                <div class="product-info">
+                    <h3 data-i18n="legumes_p1_name">لوبيا فاصوليا</h3>
+                    <div class="name-en">Cowpea Beans</div>
+                    <p data-i18n="legumes_p1_desc">لوبيا فاصوليا مصرية فاخرة، منتقاة بعناية وغنية بالبروتين</p>
+                </div>
+            </div>
+            <div class="product-card" data-aos="zoom-in">
+                <div class="product-image">
+                    <img src="assets/images/legumes.png" alt="بسلة مجففة">
+                </div>
+                <div class="product-info">
+                    <h3 data-i18n="legumes_p2_name">بسلة مجففة</h3>
+                    <div class="name-en">Dried Peas</div>
+                    <p data-i18n="legumes_p2_desc">بسلة مجففة طبيعية 100%، تحتفظ بقيمتها الغذائية الكاملة</p>
+                </div>
+            </div>
+            <div class="product-card" data-aos="zoom-in">
+                <div class="product-image">
+                    <img src="assets/images/legumes.png" alt="حمص">
+                </div>
+                <div class="product-info">
+                    <h3 data-i18n="legumes_p3_name">حمص</h3>
+                    <div class="name-en">Chickpeas</div>
+                    <p data-i18n="legumes_p3_desc">حمص فاخر منتقى يدوياً، حبة ممتلئة ونظيفة من أجود المحاصيل</p>
+                </div>
+            </div>
+            <div class="product-card" data-aos="zoom-in">
+                <div class="product-image">
+                    <img src="assets/images/legumes.png" alt="فول الصويا">
+                </div>
+                <div class="product-info">
+                    <h3 data-i18n="legumes_p4_name">فول الصويا</h3>
+                    <div class="name-en">Soybeans</div>
+                    <p data-i18n="legumes_p4_desc">فول صويا عالي الجودة، غني بالبروتين النباتي والأحماض الأمينية الأساسية</p>
+                </div>
+            </div>
+            <div class="product-card" data-aos="zoom-in">
+                <div class="product-image">
+                    <img src="assets/images/legumes.png" alt="عدس كامل">
+                </div>
+                <div class="product-info">
+                    <h3 data-i18n="legumes_p5_name">عدس كامل</h3>
+                    <div class="name-en">Whole Lentils</div>
+                    <p data-i18n="legumes_p5_desc">عدس كامل بني فاخر، حبة سليمة كاملة ذات طعم أصيل ونكهة مميزة</p>
+                </div>
+            </div>
+            <div class="product-card" data-aos="zoom-in">
+                <div class="product-image">
+                    <img src="assets/images/legumes.png" alt="فول مجروش">
+                </div>
+                <div class="product-info">
+                    <h3 data-i18n="legumes_p6_name">فول مجروش</h3>
+                    <div class="name-en">Split Fava Beans</div>
+                    <p data-i18n="legumes_p6_desc">فول مجروش ومقشور جاهز للطبخ، سريع التحضير وغني بالعناصر الغذائية</p>
+                </div>
+            </div>
+            <div class="product-card" data-aos="zoom-in">
+                <div class="product-image">
+                    <img src="assets/images/legumes.png" alt="عدس أصفر">
+                </div>
+                <div class="product-info">
+                    <h3 data-i18n="legumes_p7_name">عدس أصفر</h3>
+                    <div class="name-en">Yellow Lentils</div>
+                    <p data-i18n="legumes_p7_desc">عدس أصفر نقي مقشور، سريع الطبخ ومثالي للشوربات والأطباق المتنوعة</p>
+                </div>
+            </div>
+            <div class="product-card" data-aos="zoom-in">
+                <div class="product-image">
+                    <img src="assets/images/legumes.png" alt="فول حب">
+                </div>
+                <div class="product-info">
+                    <h3 data-i18n="legumes_p8_name">فول حب</h3>
+                    <div class="name-en">Whole Fava Beans</div>
+                    <p data-i18n="legumes_p8_desc">فول حب مصري أصيل بالقشرة الكاملة، من أجود مزارع النيل وأعلاها جودة</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div style="display: flex; align-items: center; gap: 15px;">
+                <div>
+                    <div class="footer-logo">ALBADR <span style="font-size: 0.8rem; color: #fff;">| EXPORT</span></div>
+                    <div class="copyright" style="color: var(--text-muted); font-size: 0.8rem; margin-top: 5px;">
+                        &copy; <span class="copyright-year">2025</span> <span data-i18n="copyright_all">جميع الحقوق محفوظة</span>
+                    </div>
+                </div>
+            </div>
+            <a href="https://wa.me/201019886616" target="_blank" class="footer-credit">
+                <i class="fas fa-paint-brush"></i> <span data-i18n="footer_credit">تم التصميم بواسطة CodeVix</span>
+            </a>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="assets/js/translations.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

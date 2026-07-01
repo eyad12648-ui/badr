@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>البدر | أجود التوابل والمكسرات المصرية</title>
+    <meta name="description" content="البدر لتصدير التوابل والمكسرات المصرية الفاخرة. فخامة الجودة، عبق التاريخ.">
+    <meta name="keywords" content="البدر, توابل, مكسرات, تصدير, ALBADR, spices, nuts, export, Egypt">
+    <link rel="icon" type="image/png" href="assets/images/logo-transparent.png">
+    <link rel="apple-touch-icon" href="assets/images/logo-transparent.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&family=Outfit:wght@300;500;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/flag-icons/7.3.2/css/flag-icons.min.css">
+
+    <link rel="stylesheet" href="assets/css/style.css">
+
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body data-theme="light">
+
+    <!-- Loader -->
+    <div class="premium-loader" id="loader">
+        <div style="text-align: center;">
+            <h2 class="gold-text" style="font-size: 3rem; letter-spacing: 5px;">AL BADR</h2>
+            <p style="color: var(--gold); letter-spacing: 2px; margin-top: 10px; font-size: 0.8rem; text-transform: uppercase;">Excellence in Export</p>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <a href="index.html" class="nav-brand">
+            <img src="assets/images/logo-transparent.png" alt="ALBADR" style="height: 70px; width: auto; max-width: 200px; object-fit: contain;">
+        </a>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home" class="nav-link active" data-i18n="nav_home">الرئيسية</a></li>
+            <li><a href="#about" class="nav-link" data-i18n="nav_about">من نحن</a></li>
+            <li><a href="#categories" class="nav-link" data-i18n="nav_categories">المجموعة المختارة</a></li>
+            <li><a href="#services" class="nav-link" data-i18n="nav_services">خدمات التصدير</a></li>
+            <li><a href="#branches" class="nav-link" data-i18n="nav_branches">فروعنا</a></li>
+            <li><a href="#contact" class="nav-link" data-i18n="nav_contact">تواصل معنا</a></li>
+        </ul>
+        <div class="nav-actions">
+            <div class="lang-switcher">
+                <button class="lang-btn" id="langBtn">
+                    <i class="fas fa-globe"></i>
+                    <span id="langLabel">AR</span>
+                    <i class="fas fa-chevron-down lang-arrow"></i>
+                </button>
+                <div class="lang-dropdown">
+                    <a href="?lang=ar" data-lang="ar" class="active">🇪🇬 <span data-i18n="language_ar">العربية</span></a>
+                    <a href="?lang=en" data-lang="en">🇬🇧 <span data-i18n="language_en">English</span></a>
+                    <a href="?lang=fr" data-lang="fr">🇫🇷 <span data-i18n="language_fr">Français</span></a>
+                </div>
+            </div>
+            <button class="theme-toggle" id="themeToggle" data-i18n-title="theme_light" title="الوضع النهاري">
+                <i class="fas fa-moon"></i>
+            </button>
+            <a href="https://wa.me/201015961413" class="nav-cta" data-i18n="order_now">اطلب الآن</a>
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-overlay" id="mobileOverlay"></div>
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-menu-header">
+            <img src="assets/images/logo-transparent.png" alt="ALBADR" style="height: 40px; width: auto; object-fit: contain;">
+            <button class="mobile-close" id="mobileClose">&times;</button>
+        </div>
+        <div class="mobile-menu-body">
+            <a href="index.html" class="mobile-link active" data-i18n="nav_home">الرئيسية</a>
+            <a href="index.html#about" class="mobile-link" data-i18n="nav_about">من نحن</a>
+            <a href="index.html#categories" class="mobile-link" data-i18n="nav_categories">المجموعة المختارة</a>
+            <a href="index.html#products" class="mobile-link" data-i18n="nav_products">منتجاتنا</a>
+            <a href="index.html#services" class="mobile-link" data-i18n="nav_services">خدمات التصدير</a>
+            <a href="index.html#branches" class="mobile-link" data-i18n="nav_branches">فروعنا</a>
+            <a href="index.html#testimonials" class="mobile-link" data-i18n="nav_testimonials">آراء العملاء</a>
+            <a href="index.html#faq" class="mobile-link" data-i18n="nav_faq">الأسئلة الشائعة</a>
+            <a href="index.html#contact" class="mobile-link" data-i18n="nav_contact">تواصل معنا</a>
+            <div class="mobile-menu-cta">
+                <a href="https://wa.me/201015961413" class="mobile-wa-btn"><i class="fab fa-whatsapp"></i> <span data-i18n="order_now">اطلب الآن</span></a>
+            </div>
+        </div>
+        <div class="mobile-menu-footer">
+            <a href="?lang=ar">🇪🇬 <span data-i18n="language_ar">العربية</span></a>
+            <a href="?lang=en">🇬🇧 <span data-i18n="language_en">English</span></a>
+            <a href="?lang=fr">🇫🇷 <span data-i18n="language_fr">Français</span></a>
+        </div>
+    </div>
+
+    <!-- Hero -->
+    <section class="hero" id="home">
+        <h1 data-aos="fade-up" data-i18n="hero_title1">عبق الذهب <span class="gold-text" data-i18n="hero_title2">و فخامة التراث</span></h1>
+        <div data-aos="fade-up" data-aos-delay="200">
+            <a href="#categories" class="cta-button" data-i18n="hero_btn">استكشف المجموعة الملكية</a>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section id="about">
+        <div class="about-container">
+            <div data-aos="fade-left">
+                <div class="about-image">
+                    <img src="assets/images/spices.png" alt="ALBADR Spices">
+                </div>
+            </div>
+            <div data-aos="fade-right">
+                <h2 class="section-title" data-i18n="about_title1">إرث يمتد عبر <span class="gold-text" data-i18n="about_title2">الأجيال</span></h2>
+                <p style="margin-bottom: 20px; color: var(--text-secondary);" data-i18n="about_desc">شركة البدر ليست مجرد شركة تصدير، بل هي حارس للتقاليد المصرية الأصيلة في زراعة وتحضير التوابل والمكسرات. نحن نؤمن أن الجودة هي لغة عالمية، ولذلك نسعى دائماً لتقديم الأفضل.</p>
+                <div style="display: flex; gap: 30px; margin-top: 40px;">
+                    <div>
+                        <h3 class="gold-text" style="font-size: 2rem;">+25</h3>
+                        <p style="font-size: 0.8rem;" data-i18n="about_stat1">دولة حول العالم</p>
+                    </div>
+                    <div>
+                        <h3 class="gold-text" style="font-size: 2rem;">100%</h3>
+                        <p style="font-size: 0.8rem;" data-i18n="about_stat2">منتجات طبيعية</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories -->
+    <section id="categories">
+        <div style="text-align: center; margin-bottom: 40px;">
+            <h2 class="section-title" style="display: inline-block; width: auto;" data-i18n="categories_title1">المجموعة <span class="gold-text" data-i18n="categories_title2">المختارة</span></h2>
+            <p style="color: var(--text-muted);" data-i18n="categories_desc">تشكيلة فاخرة من التوابل والمكسرات منتقاة بعناية فائقة</p>
+        </div>
+        <div class="categories-grid">
+            <a href="legumes.html" class="category-card" data-aos="zoom-in">
+                <div class="category-img">
+                    <img src="assets/images/legumes.png" data-i18n-alt="cat_legumes" alt="بقوليات">
+                    <div class="category-overlay"><i class="fas fa-arrow-left"></i></div>
+                    <div class="category-title"><h3 data-i18n="cat_legumes">بقوليات</h3></div>
+                </div>
+            </a>
+            <a href="herbs.html" class="category-card" data-aos="zoom-in" data-aos-delay="100">
+                <div class="category-img">
+                    <img src="assets/images/2.png" data-i18n-alt="cat_herbs" alt="أعشاب">
+                    <div class="category-overlay"><i class="fas fa-arrow-left"></i></div>
+                    <div class="category-title"><h3 data-i18n="cat_herbs">أعشاب</h3></div>
+                </div>
+            </a>
+            <a href="spices.html" class="category-card" data-aos="zoom-in" data-aos-delay="200">
+                <div class="category-img">
+                    <img src="assets/images/spices.png" data-i18n-alt="cat_spices" alt="بهارات">
+                    <div class="category-overlay"><i class="fas fa-arrow-left"></i></div>
+                    <div class="category-title"><h3 data-i18n="cat_spices">بهارات</h3></div>
+                </div>
+            </a>
+            <a href="dried-fruits-grains.html" class="category-card" data-aos="zoom-in" data-aos-delay="300">
+                <div class="category-img">
+                    <img src="assets/images/i.webp" data-i18n-alt="cat_dried" alt="فواكه مجففة وحبوب">
+                    <div class="category-overlay"><i class="fas fa-arrow-left"></i></div>
+                    <div class="category-title"><h3 data-i18n="cat_dried">فواكه مجففة وحبوب</h3></div>
+                </div>
+            </a>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" style="background: var(--section-alt);">
+        <div style="text-align: center; margin-bottom: 60px;">
+            <h2 class="section-title" style="display: inline-block; width: auto;" data-i18n="services_title1">خدماتنا <span class="gold-text" data-i18n="services_title2">العالمية</span></h2>
+        </div>
+        <div class="features">
+            <div class="feature-item" data-aos="fade-up">
+                <i class="fas fa-ship feature-icon"></i>
+                <h3 style="margin-bottom: 15px;" data-i18n="service1_title">شحن دولي متميز</h3>
+                <p style="font-size: 0.9rem; color: var(--text-muted);" data-i18n="service1_desc">نضمن وصول شحناتكم بأعلى معايير الأمان والسرعة إلى أي مكان في العالم.</p>
+            </div>
+            <div class="feature-item" data-aos="fade-up" data-aos-delay="200">
+                <i class="fas fa-shield-halved feature-icon"></i>
+                <h3 style="margin-bottom: 15px;" data-i18n="service2_title">شهادات جودة عالمية</h3>
+                <p style="font-size: 0.9rem; color: var(--text-muted);" data-i18n="service2_desc">منتجاتنا تخضع لأدق اختبارات الجودة وتحمل شهادات معتمدة دولياً.</p>
+            </div>
+            <div class="feature-item" data-aos="fade-up" data-aos-delay="400">
+                <i class="fas fa-box-open feature-icon"></i>
+                <h3 style="margin-bottom: 15px;" data-i18n="service3_title">تغليف فاخر</h3>
+                <p style="font-size: 0.9rem; color: var(--text-muted);" data-i18n="service3_desc">تغليف مبتكر يحافظ على نضارة وجودة المنتج ويعكس فخامة العلامة التجارية.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Us -->
+    <section style="background: linear-gradient(180deg, rgba(15, 61, 46, 0.04) 0%, transparent 100%); background-color: var(--section-alt);">
+        <div style="text-align: center; max-width: 800px; margin: 0 auto;">
+            <h2 class="section-title" style="display: inline-block; width: auto;" data-i18n="why_title1">لماذا تختار <span class="gold-text" data-i18n="why_title2">البدر؟</span></h2>
+            <div class="why-grid">
+                <div data-aos="fade-left">
+                    <h3 class="gold-text" data-i18n="why_q1">جودة لا تضاهى</h3>
+                    <p style="font-size: 0.9rem;" data-i18n="why_q1_desc">نختار حباتنا واحدة تلو الأخرى لضمان التميز.</p>
+                </div>
+                <div data-aos="fade-right">
+                    <h3 class="gold-text" data-i18n="why_q2">أسعار منافسة</h3>
+                    <p style="font-size: 0.9rem;" data-i18n="why_q2_desc">نوازن بين الرفاهية والسعر العادل لعملائنا.</p>
+                </div>
+                <div data-aos="fade-left" data-aos-delay="200">
+                    <h3 class="gold-text" data-i18n="why_q3">فريق محترف</h3>
+                    <p style="font-size: 0.9rem;" data-i18n="why_q3_desc">خبراء في مجال التجارة الدولية والتصدير.</p>
+                </div>
+                <div data-aos="fade-right" data-aos-delay="200">
+                    <h3 class="gold-text" data-i18n="why_q4">دعم متواصل</h3>
+                    <p style="font-size: 0.9rem;" data-i18n="why_q4_desc">خدمة عملاء على مدار الساعة بجميع اللغات.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Carousel -->
+    <section id="testimonials">
+        <div style="text-align: center; margin-bottom: 60px;">
+            <h2 class="section-title" style="display: inline-block; width: auto;" data-i18n="testimonials_title1">آراء <span class="gold-text" data-i18n="testimonials_title2">العملاء</span></h2>
+            <p style="color: var(--text-muted);" data-i18n="testimonials_desc">ماذا يقول عملاؤنا عن تجربتهم مع البدر</p>
+        </div>
+        <div class="testimonials-carousel">
+            <div class="testimonials-track" id="testimonialsTrack">
+                <div class="testimonial-slide">
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                        <p class="testimonial-text" data-i18n="testimonial_1_text">"تعاملت مع عدة شركات لكن البدر هم الأفضل في الجودة والالتزام. أنصح الجميع بالتعامل معهم."</p>
+                        <div class="testimonial-author">
+                            <div class="testimonial-avatar">أ</div>
+                            <div><h4 data-i18n="testimonial_1_name">أحمد السيد</h4><span data-i18n="testimonial_1_role">مستورد من الإمارات</span></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-slide">
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                        <p class="testimonial-text" data-i18n="testimonial_2_text">"منتجات رائعة وتغليف فاخر، وصلتني الشحنة في الوقت المحدد وبحالة ممتازة. شكراً البدر."</p>
+                        <div class="testimonial-author">
+                            <div class="testimonial-avatar">س</div>
+                            <div><h4 data-i18n="testimonial_2_name">سارة العمري</h4><span data-i18n="testimonial_2_role">صاحبة متجر مكسرات</span></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-slide">
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                        <p class="testimonial-text" data-i18n="testimonial_3_text">"التعامل مع البدر يجعلني أثق بمنتجاتي. الجودة ثابتة والأسعار منافسة جداً."</p>
+                        <div class="testimonial-author">
+                            <div class="testimonial-avatar">ع</div>
+                            <div><h4 data-i18n="testimonial_3_name">عبدالله الغامدي</h4><span data-i18n="testimonial_3_role">موزع معتمد بالمملكة</span></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-slide">
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i></div>
+                        <p class="testimonial-text" data-i18n="testimonial_4_text">"التوابل عندهم شيء خرافي! النكهة مختلفة تماماً عن أي مكان آخر. تجربة رائعة."</p>
+                        <div class="testimonial-author">
+                            <div class="testimonial-avatar">م</div>
+                            <div><h4 data-i18n="testimonial_4_name">مريم حسن</h4><span data-i18n="testimonial_4_role">شيف محترف</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonials-nav">
+                <button class="testimonial-arrow testimonial-prev" id="testimonialPrev" aria-label="Previous"><i class="fas fa-chevron-left"></i></button>
+                <div class="testimonials-dots" id="testimonialsDots"></div>
+                <button class="testimonial-arrow testimonial-next" id="testimonialNext" aria-label="Next"><i class="fas fa-chevron-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Branches -->
+    <section id="branches" style="background: var(--section-alt);">
+        <div style="text-align: center; margin-bottom: 60px;">
+            <h2 class="section-title" style="display: inline-block; width: auto;" data-i18n="branches_title1">فروعنا <span class="gold-text" data-i18n="branches_title2">حول العالم</span></h2>
+            <p style="color: var(--text-muted);" data-i18n="branches_desc">نحن حيث تكون أنت — مكاتبنا وفروعنا في خدمتكم</p>
+        </div>
+        <div class="branches-grid">
+            <div class="branch-card" data-aos="fade-up" onclick="window.open('https://maps.app.goo.gl/bbcugfbqRXbbcYWy5', '_blank')" style="cursor: pointer;">
+                <div class="branch-icon"><span class="fi fi-eg"></span></div>
+                <h3 class="branch-name" data-i18n="branch_egypt">الفرع الرئيسي</h3>
+                <span class="branch-country" data-i18n="branch_egypt_country">مصر</span>
+                <p class="branch-address" data-i18n="branch_egypt_addr">كفر الشيخ، جمهورية مصر العربية</p>
+                <div class="branch-divider"></div>
+                <div class="branch-meta"><i class="fas fa-phone"></i><span>+20 101 596 1413</span></div>
+            </div>
+            <div class="branch-card" data-aos="fade-up" data-aos-delay="100" onclick="window.open('https://maps.app.goo.gl/bEcd6W8k9t3Acbq66?g_st=ic', '_blank')" style="cursor: pointer;">
+                <div class="branch-icon"><span class="fi fi-sa"></span></div>
+                <h3 class="branch-name" data-i18n="branch_saudi">فرع المملكة العربية السعودية</h3>
+                <span class="branch-country" data-i18n="branch_saudi_country">السعودية</span>
+                <p class="branch-address" data-i18n="branch_saudi_addr">جدة، دوار النجوم، طريق المحجر</p>
+                <div class="branch-divider"></div>
+                <div class="branch-meta"><i class="fas fa-phone"></i><span>+966 53 088 2651</span></div>
+            </div>
+            <div class="branch-card" data-aos="fade-up" data-aos-delay="200" onclick="window.open('https://www.google.com/maps/search/UNIT+7+INITIAL+BUSINESS+CENTRE+WILSON+BUSINESS+PARK+MANCHESTER+ENGLAND', '_blank')" style="cursor: pointer;">
+                <div class="branch-icon"><span class="fi fi-gb"></span></div>
+                <h3 class="branch-name" data-i18n="branch_uk">فرع المملكة المتحدة</h3>
+                <span class="branch-country" data-i18n="branch_uk_country">بريطانيا</span>
+                <p class="branch-address" data-i18n="branch_uk_addr">UNIT 7 INITIAL BUSINESS CENTRE<br>WILSON BUSINESS PARK<br>MANCHESTER, ENGLAND</p>
+                <div class="branch-divider"></div>
+                <div class="branch-meta"><i class="fas fa-phone"></i><span>+966 53 088 2651</span></div>
+            </div>
+            <div class="branch-card" data-aos="fade-up" data-aos-delay="300" onclick="window.open('https://www.google.com/maps/search/1209+MOUNTAIN+ROAD+PL+NE+STE+R+ALBUQUERQUE+NM+87110+NEW+MEXICO+USA', '_blank')" style="cursor: pointer;">
+                <div class="branch-icon"><span class="fi fi-us"></span></div>
+                <h3 class="branch-name" data-i18n="branch_usa">فرع الولايات المتحدة</h3>
+                <span class="branch-country" data-i18n="branch_usa_country">أمريكا</span>
+                <p class="branch-address" data-i18n="branch_usa_addr">1209 MOUNTAIN ROAD PL NE, STE R<br>ALBUQUERQUE, NM 87110<br>NEW MEXICO, USA</p>
+                <div class="branch-divider"></div>
+                <div class="branch-meta"><i class="fas fa-phone"></i><span>+966 53 088 2651</span></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq">
+        <div style="text-align: center; margin-bottom: 60px;">
+            <h2 class="section-title" style="display: inline-block; width: auto;" data-i18n="faq_title1">الأسئلة <span class="gold-text" data-i18n="faq_title2">الشائعة</span></h2>
+            <p style="color: var(--text-muted);" data-i18n="faq_desc">إجابات على أكثر الأسئلة شيوعاً حول منتجاتنا وخدماتنا</p>
+        </div>
+        <div class="faq-container">
+            <div class="faq-item" data-aos="fade-up">
+                <button class="faq-question" data-i18n="faq_q1">ما هي منتجات شركة البدر؟<span class="faq-icon"></span></button>
+                <div class="faq-answer"><p data-i18n="faq_a1">تقدم شركة البدر تشكيلة واسعة من التوابل الطبيعية والمكسرات الفاخرة والبقوليات والأعشاب والفواكه المجففة، جميعها منتقاة بعناية من أجود المحاصيل المصرية.</p></div>
+            </div>
+            <div class="faq-item" data-aos="fade-up" data-aos-delay="50">
+                <button class="faq-question" data-i18n="faq_q2">هل تقومون بالشحن الدولي؟<span class="faq-icon"></span></button>
+                <div class="faq-answer"><p data-i18n="faq_a2">نعم، نوفر خدمة الشحن الدولي إلى جميع أنحاء العالم. لدينا شراكات مع كبرى شركات الشحن لضمان وصول منتجاتكم بأمان وفي الوقت المحدد.</p></div>
+            </div>
+            <div class="faq-item" data-aos="fade-up" data-aos-delay="100">
+                <button class="faq-question" data-i18n="faq_q3">ما هي شهادات الجودة التي تمتلكونها؟<span class="faq-icon"></span></button>
+                <div class="faq-answer"><p data-i18n="faq_a3">نمتلك شهادات جودة دولية معتمدة تشمل ISO 22000 لإدارة سلامة الغذاء و HACCP لتحليل المخاطر. جميع منتجاتنا تخضع لفحوصات دقيقة في معامل متخصصة.</p></div>
+            </div>
+            <div class="faq-item" data-aos="fade-up" data-aos-delay="150">
+                <button class="faq-question" data-i18n="faq_q4">ما هي طرق الدفع المتاحة؟<span class="faq-icon"></span></button>
+                <div class="faq-answer"><p data-i18n="faq_a4">نوفر عدة طرق دفع مرنة تشمل التحويل البنكي الدولي وخطابات الاعتماد (LC) والدفع عبر بطاقات الائتمان للحجز المسبق.</p></div>
+            </div>
+            <div class="faq-item" data-aos="fade-up" data-aos-delay="200">
+                <button class="faq-question" data-i18n="faq_q5">كم تستغرق عملية الشحن؟<span class="faq-icon"></span></button>
+                <div class="faq-answer"><p data-i18n="faq_a5">تختلف مدة الشحن حسب الوجهة، لكن في المتوسط تستغرق الشحنات من 5 إلى 14 يوماً عمل للوجهات الدولية. نوفر خدمة التتبع لمتابعة شحنتكم خطوة بخطوة.</p></div>
+            </div>
+            <div class="faq-item" data-aos="fade-up" data-aos-delay="250">
+                <button class="faq-question" data-i18n="faq_q6">هل يمكنني طلب عينة قبل الشراء؟<span class="faq-icon"></span></button>
+                <div class="faq-answer"><p data-i18n="faq_a6">نعم، نوفر خدمة طلب العينات للعملاء الجدد. يمكنكم التواصل معنا عبر واتساب لطلب عينة من أي منتج وسنقوم بتوفيرها لكم.</p></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Catalog -->
+    <section id="catalog" style="background: var(--section-alt);">
+        <div class="catalog-container" data-aos="fade-up">
+            <div class="catalog-content">
+                <h2 class="section-title" style="display: block; text-align: center;" data-i18n="catalog_title1">طلب <span class="gold-text" data-i18n="catalog_title2">كاتالوج</span></h2>
+                <p style="text-align: center; color: var(--text-muted); margin-bottom: 30px;" data-i18n="catalog_desc">احصل على كتالوجنا المجاني وتعرف على أحدث منتجاتنا وعروضنا الحصرية.</p>
+
+                <p style="text-align: center; color: var(--text-muted); margin-bottom: 40px;" data-i18n="contact_desc">املأ النموذج أدناه وسيقوم فريقنا بالتواصل معك خلال 24 ساعة.</p>
+                <form onsubmit="sendViaWhatsApp(event)">
+                    <div class="form-group">
+                        <label data-i18n="contact_name">الاسم الكامل</label>
+                        <input type="text" id="waName" data-i18n-placeholder="contact_name_placeholder" placeholder="أدخل اسمك هنا..." required>
+                    </div>
+                    <div class="form-group">
+                        <label data-i18n="contact_email">البريد الإلكتروني</label>
+                        <input type="email" id="waEmail" data-i18n-placeholder="contact_email_placeholder" placeholder="example@domain.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label data-i18n="contact_message">الرسالة</label>
+                        <textarea id="waMessage" rows="5" data-i18n-placeholder="contact_message_placeholder" placeholder="كيف يمكننا مساعدتكم؟"></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn" data-i18n="contact_btn">إرسال الطلب الآن</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div style="display: flex; align-items: center; gap: 15px;">
+                <div>
+                    <div class="footer-logo">ALBADR <span style="font-size: 0.8rem; color: #fff;">| EXPORT</span></div>
+                    <div class="copyright" style="color: var(--text-muted); font-size: 0.8rem; margin-top: 5px;">
+                        &copy; <span class="copyright-year">2025</span> <span data-i18n="copyright_all">جميع الحقوق محفوظة</span>
+                    </div>
+                </div>
+            </div>
+            <a href="https://wa.me/201019886616" target="_blank" class="footer-credit">
+                <i class="fas fa-paint-brush"></i> <span data-i18n="footer_credit">تم التصميم بواسطة CodeVix</span>
+            </a>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp -->
+    <a href="https://wa.me/966530882651" target="_blank" class="whatsapp-float" id="whatsappFloat" title="WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="assets/js/translations.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
